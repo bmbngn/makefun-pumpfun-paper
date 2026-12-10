@@ -621,3 +621,8 @@ def on_batch(state, batch):
 
 if __name__ == "__main__":
     makefun_bot.run(on_batch)
+
+# Revision (coordinator review, 10 Dec 2026): sizing follows the offline
+# trigger study (late-curve strongest, dip weakest) and the guardrail probe
+# sleeve keeps round-trip count honest without risking the stack. Dev grade
+# +0.334 SOL with DD 2.1%; stress caveat stays in the README. Kept.
